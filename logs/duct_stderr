@@ -1,0 +1,39 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-12 18:23:05,744 [    INFO] Validating 6 files
+2026-12-12 18:23:13,664 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:23:13,870 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:23:13,911 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:23:13,915 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:23:13,989 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:23:14,544 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:23:14,548 [    INFO] [1/6] sub-mouse412804/sub-mouse412804_ecephys.nwb: 3 issues
+2026-12-12 18:23:14,639 [    INFO] [2/6] sub-mouse412804/sub-mouse412804_ses-20200824T155543.nwb: 5 issues
+2026-12-12 18:23:14,699 [    INFO] [3/6] sub-P29-16-05-14-retina02-left/sub-P29-16-05-14-retina02-left_ecephys.nwb: 3 issues
+2026-12-12 18:23:14,894 [    INFO] [4/6] sub-mouse412804/sub-mouse412804_ses-20200824T155542.nwb: 4 issues
+2026-12-12 18:23:15,034 [    INFO] [5/6] sub-MEAREC-250neuron-Neuropixels/sub-MEAREC-250neuron-Neuropixels_ecephys.nwb: 9 issues
+2026-12-12 18:23:15,289 [    INFO] [6/6] sub-c1/sub-c1_ecephys.nwb: 4 issues
+2026-12-12 18:23:15,922 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 34
+By severity:
+  ERROR: 23
+  WARNING: 5
+  INFO: 6
+By validator:
+  nwbinspector: 25
+  dandi: 6
+  pynwb: 3
+By standard:
+  N/A: 25
+  DANDI-LAYOUT: 6
+  NWB: 3
+2026-12-12 18:23:15,923 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.12-18.23.03Z-3920.log
+2026-12-12 18:23:16,554 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.12-18.23.16Z-6686.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
